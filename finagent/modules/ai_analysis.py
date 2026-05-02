@@ -345,6 +345,7 @@ def run_ai_analysis(
     returns_matrix: Optional[pd.DataFrame] = None,
     company_info: Optional[Dict[str, dict]] = None,
     run_id: str = "",
+    charts_dir: str = "",
 ) -> dict:
     """
     Build context, call Groq, save Markdown + Word report.
@@ -390,6 +391,7 @@ def run_ai_analysis(
             cleaned=cleaned,
             company_info=company_info,
             output_dir=out_dir,
+            charts_dir=charts_dir or "",
         )
         logger.info("Word report saved → %s", docx_path)
     except Exception as exc:

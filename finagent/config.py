@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # ─── Assets ───────────────────────────────────────────────────────────────────
-STOCK_TICKERS    = ["C", "MCD", "PLTR", "WMT"]   # Target stocks to analyse
+STOCK_TICKERS    = ["AAPL", "MSFT", "NVDA", "GOOGL"]   # Target stocks to analyse
 BENCHMARK_TICKER = "^GSPC"                               # S&P 500 as benchmark
 MACRO_SYMBOLS    = {                                     # Macro / commodity proxies
     "Gold":    "GC=F",

@@ -187,6 +187,7 @@ def phase_ai_analysis(
     returns_matrix,
     company_info: dict = None,
     run_id: str = "",
+    charts_dir: str = "",
 ):
     _banner("Phase 4 — AI Analysis (Groq)")
 
@@ -203,6 +204,7 @@ def phase_ai_analysis(
         returns_matrix=returns_matrix,
         company_info=company_info,
         run_id=run_id,
+        charts_dir=charts_dir,
     )
 
     if result:
@@ -286,7 +288,8 @@ def main():
         sys.exit(1)
 
     charts = phase_visualise(cleaned, returns_matrix, run_id=run_id)
-    result = phase_ai_analysis(cleaned, macro_data, news_data, returns_matrix, company_info, run_id=run_id)
+    charts_dir = os.path.join(cfg.CHARTS_DIR, run_id) if run_id else cfg.CHARTS_DIR
+    result = phase_ai_analysis(cleaned, macro_data, news_data, returns_matrix, company_info, run_id=run_id, charts_dir=charts_dir)
 
     print_summary(cleaned, charts, result, time.time() - t0, run_id)
 
