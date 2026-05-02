@@ -1,0 +1,123 @@
+19:31:36  INFO      Collecting stock data: C
+19:31:36  INFO        ✓ C: 251 rows  [2025-05-02 → 2026-05-01]
+19:31:36  INFO        ✓ C: 251 rows  [2025-05-02 → 2026-05-01]
+19:31:37  INFO      Collecting stock data: MCD
+19:31:37  INFO      Collecting stock data: MCD
+19:31:37  INFO        ✓ MCD: 251 rows  [2025-05-02 → 2026-05-01]
+19:31:37  INFO        ✓ MCD: 251 rows  [2025-05-02 → 2026-05-01]
+19:31:37  INFO      Collecting stock data: PLTR
+19:31:37  INFO      Collecting stock data: PLTR
+19:31:37  INFO        ✓ PLTR: 251 rows  [2025-05-02 → 2026-05-01]
+19:31:37  INFO        ✓ PLTR: 251 rows  [2025-05-02 → 2026-05-01]
+19:31:38  INFO      Collecting stock data: WMT
+19:31:38  INFO      Collecting stock data: WMT
+19:31:38  INFO        ✓ WMT: 251 rows  [2025-05-02 → 2026-05-01]
+19:31:38  INFO        ✓ WMT: 251 rows  [2025-05-02 → 2026-05-01]
+19:31:38  INFO      Collecting macro data: Gold (GC=F)
+19:31:38  INFO      Collecting macro data: Gold (GC=F)
+19:31:38  INFO        ✓ Gold: 252 rows
+19:31:38  INFO        ✓ Gold: 252 rows
+19:31:39  INFO      Collecting macro data: Oil_WTI (CL=F)
+19:31:39  INFO      Collecting macro data: Oil_WTI (CL=F)
+19:31:39  INFO        ✓ Oil_WTI: 252 rows
+19:31:39  INFO        ✓ Oil_WTI: 252 rows
+19:31:39  INFO      Collecting macro data: USD_EUR (EURUSD=X)
+19:31:39  INFO      Collecting macro data: USD_EUR (EURUSD=X)
+19:31:39  INFO        ✓ USD_EUR: 260 rows
+19:31:39  INFO        ✓ USD_EUR: 260 rows
+19:31:40  INFO      Collecting news: C
+19:31:40  INFO      Collecting news: C
+19:31:40  INFO        ✓ C: 5 headlines
+19:31:40  INFO        ✓ C: 5 headlines
+19:31:40  INFO      Collecting news: MCD
+19:31:40  INFO      Collecting news: MCD
+19:31:41  INFO        ✓ MCD: 5 headlines
+19:31:41  INFO        ✓ MCD: 5 headlines
+19:31:41  INFO      Collecting news: PLTR
+19:31:41  INFO      Collecting news: PLTR
+19:31:41  INFO        ✓ PLTR: 5 headlines
+19:31:41  INFO        ✓ PLTR: 5 headlines
+19:31:41  INFO      Collecting news: WMT
+19:31:41  INFO      Collecting news: WMT
+19:31:42  INFO        ✓ WMT: 5 headlines
+19:31:42  INFO        ✓ WMT: 5 headlines
+19:31:42  INFO      Collecting company info: C
+19:31:42  INFO      Collecting company info: C
+19:31:42  INFO        ✓ C: Financial Services / Banks - Diversified
+19:31:42  INFO        ✓ C: Financial Services / Banks - Diversified
+19:31:43  INFO      Collecting company info: MCD
+19:31:43  INFO      Collecting company info: MCD
+19:31:43  INFO        ✓ MCD: Consumer Cyclical / Restaurants
+19:31:43  INFO        ✓ MCD: Consumer Cyclical / Restaurants
+19:31:43  INFO      Collecting company info: PLTR
+19:31:43  INFO      Collecting company info: PLTR
+19:31:44  INFO        ✓ PLTR: Technology / Software - Infrastructure
+19:31:44  INFO        ✓ PLTR: Technology / Software - Infrastructure
+19:31:44  INFO      Collecting company info: WMT
+19:31:44  INFO      Collecting company info: WMT
+19:31:44  INFO        ✓ WMT: Consumer Defensive / Discount Stores
+19:31:44  INFO        ✓ WMT: Consumer Defensive / Discount Stores
+19:31:45  INFO      Cleaning: C
+19:31:45  INFO        C: filled 0 missing values
+19:31:45  INFO        C: flagged 4 outliers in Daily_Return (|z| > 3.0)
+19:31:45  INFO        C: ✓ cleaned  (251 rows, 14 cols)
+19:31:45  INFO        Saved cleaned → c:\Users\Admin\Downloads\finagent_runs\finagent\data\processed\C_clean.csv
+19:31:45  INFO      Cleaning: MCD
+19:31:45  INFO        MCD: filled 0 missing values
+19:31:45  INFO        MCD: flagged 1 outliers in Daily_Return (|z| > 3.0)
+19:31:45  INFO        MCD: ✓ cleaned  (251 rows, 14 cols)
+19:31:45  INFO        Saved cleaned → c:\Users\Admin\Downloads\finagent_runs\finagent\data\processed\MCD_clean.csv
+19:31:45  INFO      Cleaning: PLTR
+19:31:45  INFO        PLTR: filled 0 missing values
+19:31:45  INFO        PLTR: flagged 2 outliers in Daily_Return (|z| > 3.0)
+19:31:45  INFO        PLTR: ✓ cleaned  (251 rows, 14 cols)
+19:31:45  INFO        Saved cleaned → c:\Users\Admin\Downloads\finagent_runs\finagent\data\processed\PLTR_clean.csv
+19:31:45  INFO      Cleaning: WMT
+19:31:45  INFO        WMT: filled 0 missing values
+19:31:45  INFO        WMT: flagged 3 outliers in Daily_Return (|z| > 3.0)
+19:31:45  INFO        WMT: ✓ cleaned  (251 rows, 14 cols)
+19:31:45  INFO        Saved cleaned → c:\Users\Admin\Downloads\finagent_runs\finagent\data\processed\WMT_clean.csv
+19:31:45  INFO      Cleaning: C
+19:31:45  INFO        C: filled 0 missing values
+19:31:45  INFO        C: flagged 4 outliers in Daily_Return (|z| > 3.0)
+19:31:45  INFO        C: ✓ cleaned  (251 rows, 14 cols)
+19:31:45  INFO        Saved cleaned → c:\Users\Admin\Downloads\finagent_runs\finagent\data\processed\C_clean.csv
+19:31:45  INFO      Cleaning: MCD
+19:31:45  INFO        MCD: filled 0 missing values
+19:31:45  INFO        MCD: flagged 1 outliers in Daily_Return (|z| > 3.0)
+19:31:45  INFO        MCD: ✓ cleaned  (251 rows, 14 cols)
+19:31:45  INFO        Saved cleaned → c:\Users\Admin\Downloads\finagent_runs\finagent\data\processed\MCD_clean.csv
+19:31:45  INFO      Cleaning: PLTR
+19:31:45  INFO        PLTR: filled 0 missing values
+19:31:45  INFO        PLTR: flagged 2 outliers in Daily_Return (|z| > 3.0)
+19:31:45  INFO        PLTR: ✓ cleaned  (251 rows, 14 cols)
+19:31:45  INFO        Saved cleaned → c:\Users\Admin\Downloads\finagent_runs\finagent\data\processed\PLTR_clean.csv
+19:31:45  INFO      Cleaning: WMT
+19:31:45  INFO        WMT: filled 0 missing values
+19:31:45  INFO        WMT: flagged 3 outliers in Daily_Return (|z| > 3.0)
+19:31:45  INFO        WMT: ✓ cleaned  (251 rows, 14 cols)
+19:31:45  INFO        Saved cleaned → c:\Users\Admin\Downloads\finagent_runs\finagent\data\processed\WMT_clean.csv
+19:31:46  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart1_price_volume.png
+19:31:46  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart1_price_volume.png
+19:31:46  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart2_correlation_heatmap.png
+19:31:47  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart2_correlation_heatmap.png
+19:31:47  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart3_return_distribution.png
+19:31:47  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart3_return_distribution.png
+19:31:48  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart4_rolling_stats.png
+19:31:48  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart4_rolling_stats.png
+19:31:48  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart5_cumulative_returns.png
+19:31:48  INFO      Building data context for Groq analysis…
+19:31:48  INFO        Context: ~1470 words (~1911 tokens)
+19:31:48  INFO      Calling Groq (llama-3.3-70b-versatile) for financial analysis…
+19:31:48  INFO        Saved chart → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\charts\20260502_193136\chart5_cumulative_returns.png
+19:31:48  INFO      Building data context for Groq analysis…
+19:31:48  INFO        Context: ~1470 words (~1911 tokens)
+19:31:48  INFO      Calling Groq (llama-3.3-70b-versatile) for financial analysis…
+19:31:49  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+19:31:49  INFO      Retrying request to /openai/v1/chat/completions in 1.000000 seconds
+19:31:54  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+19:31:54  INFO      Markdown report saved → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\reports\20260502_193136\ai_analysis_20260502_193136.md
+19:31:54  INFO      Word report saved → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\reports\20260502_193136\FinAgent_Report_20260502_193154.docx
+19:31:57  INFO      HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+19:31:57  INFO      Markdown report saved → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\reports\20260502_193136\ai_analysis_20260502_193136.md
+19:31:57  INFO      Word report saved → c:\Users\Admin\Downloads\finagent_runs\finagent\outputs\reports\20260502_193136\FinAgent_Report_20260502_193157.docx
